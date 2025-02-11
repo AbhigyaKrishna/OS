@@ -13,6 +13,7 @@ runner = "bootimage runner"
 [unstable]
 build-std-features = ["compiler-builtins-mem"]
 build-std = ["core", "compiler_builtins"]
+panic-abort-tests = true
 
 [build]
 target = "x86_64-ai_os.json"
